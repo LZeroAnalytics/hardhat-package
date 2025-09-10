@@ -41,7 +41,7 @@ You can run this Kurtosis package directly from the command line:
 kurtosis github login .
 
 # 2. Run the package, passing the project URL as a parameter
-kurtosis run --enclave hardhat . -- '{"project_url": "github.com/LZeroAnalytics/hardhat-vrf-contracts"}'
+kurtosis run --enclave hardhat . -- '{"project_url": "github.com/0xBloctopus/hardhat-vrf-contracts"}'
 ```
 - The first command logs you into GitHub for Kurtosis to access private repos.
 - The second command runs the package in a new enclave, passing the Hardhat project URL as a parameter.
